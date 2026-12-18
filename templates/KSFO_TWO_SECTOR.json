@@ -1,0 +1,130 @@
+{
+  "base_name": "KSFO_TWO",
+  "info": {
+    "name": "KSFO TWO-SECTOR DEMO",
+    "code": "KSFO_TWO",
+    "airport": "KSFO",
+    "center": [37.61980611111111, -122.3748211111111],
+    "lat_scale": 60.0,
+    "lon_scale": 47.525,
+    "mag_var": 0.0,
+    "scale": 1.0
+  },
+  "vors": [
+    {
+      "id": "SFO",
+      "freq": 115.8,
+      "lat": 37.619499166666664,
+      "lon": -122.37400055555555
+    }
+  ],
+  "fixes": [
+    {
+      "name": "SFO",
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111
+    }
+  ],
+  "airports": [
+    {
+      "icao": "KSFO",
+      "freq": 120.5,
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111,
+      "class": "D"
+    }
+  ],
+  "runways": [
+    {
+      "ends": ["10L", "28R"],
+      "headings": [118, 298],
+      "points": [
+        [37.62874194444444, -122.39341],
+        [37.61353805555556, -122.35716]
+      ],
+      "airport": "KSFO"
+    }
+  ],
+  "geo": [
+    {
+      "group": "KSFO DEMO RUNWAY",
+      "points": [
+        [37.62874194444444, -122.39341],
+        [37.61353805555556, -122.35716]
+      ],
+      "color": 16777215
+    }
+  ],
+  "positions": [
+    {
+      "name": "KSFO_TWR",
+      "radio": "San Francisco Tower",
+      "freq": 120.5,
+      "id": "KSFO_TWR",
+      "middle": "T",
+      "prefix": "KSFO",
+      "suffix": "TWR",
+      "acode_start": "7101",
+      "acode_end": "7177"
+    },
+    {
+      "name": "KSFO_APP",
+      "radio": "San Francisco Approach",
+      "freq": 124.2,
+      "id": "KSFO_APP",
+      "middle": "A",
+      "prefix": "KSFO",
+      "suffix": "APP",
+      "acode_start": "5201",
+      "acode_end": "5277"
+    }
+  ],
+  "circles": [
+    {
+      "name": "KSFO_TWR_B",
+      "center": "SFO",
+      "radius": 5
+    },
+    {
+      "name": "KSFO_APP_B",
+      "center": "SFO",
+      "radius": 30
+    }
+  ],
+  "sectors": [
+    {
+      "name": "KSFO_TWR",
+      "lower": 0,
+      "upper": 3000,
+      "owners": ["KSFO_TWR", "KSFO_APP"],
+      "borders": ["KSFO_TWR_B"],
+      "depapt": ["KSFO"],
+      "arrapt": ["KSFO"]
+    },
+    {
+      "name": "KSFO_APP",
+      "lower": 0,
+      "upper": 10000,
+      "owners": ["KSFO_APP", "KSFO_TWR"],
+      "borders": ["KSFO_APP_B"],
+      "depapt": ["KSFO"],
+      "arrapt": ["KSFO"]
+    }
+  ],
+  "metadata": {
+    "title": "KSFO Two-Sector Demo",
+    "version": "1.0.0",
+    "airac": "DEMO",
+    "license": "Demo data only; not for operational use.",
+    "sources": [
+      {
+        "name": "EuroScope sector tutorial examples",
+        "note": "教学数据"
+      }
+    ],
+    "notes": [
+      "演示 TWR/APP 两层扇区与 OWNER 兜底。",
+      "只开 TWR 时，APP 外层由 TWR 按 OWNER 接管。"
+    ]
+  }
+}

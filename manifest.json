@@ -1,0 +1,38 @@
+{
+  "name": "euroscope-sector-builder",
+  "version": "1.1.0",
+  "license": "MIT",
+  "entry": "SKILL.md",
+  "description": "Build, validate, and package EuroScope sector files (.sct2/.sct + .ese) from a JSON spec, with deterministic generators and static checks.",
+  "runtime": {
+    "python": ">=3.10",
+    "third_party_dependencies": []
+  },
+  "commands": {
+    "build": "python scripts/build_sector.py SPEC.json --out OUTDIR",
+    "validate": "python scripts/validate_sector.py BASE.sct2 BASE.ese --strict",
+    "selftest": "python scripts/selftest.py"
+  },
+  "inputs": [
+    "JSON sector spec (see references/spec-schema.md)",
+    "optional AIP/OSM/OurAirports/X-Plane data"
+  ],
+  "outputs": [
+    "BASE.sct2",
+    "BASE.ese",
+    "README.md (when metadata is present)",
+    "optional build_report.json"
+  ],
+  "templates": [
+    "templates/KSFO_DEMO.json",
+    "templates/KSFO_TWO_SECTOR.json",
+    "templates/KSFO_FEATURES.json"
+  ],
+  "references": [
+    "references/spec-schema.md",
+    "references/format-spec.md",
+    "references/data-pipeline.md",
+    "references/troubleshooting.md",
+    "references/full-guide.md"
+  ]
+}

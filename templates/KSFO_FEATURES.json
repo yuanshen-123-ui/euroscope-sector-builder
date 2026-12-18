@@ -1,0 +1,249 @@
+{
+  "base_name": "KSFO_FEATURES",
+  "info": {
+    "name": "KSFO FEATURES DEMO",
+    "code": "KSFO_FEATURES",
+    "airport": "KSFO",
+    "center": [37.61980611111111, -122.3748211111111],
+    "lat_scale": 60.0,
+    "lon_scale": 47.525,
+    "mag_var": 0.0,
+    "scale": 1.0
+  },
+  "colors": {
+    "kRunway": 16777215,
+    "kWater": 16711680
+  },
+  "vors": [
+    {
+      "id": "SFO",
+      "freq": 115.8,
+      "lat": 37.619499166666664,
+      "lon": -122.37400055555555
+    }
+  ],
+  "fixes": [
+    {
+      "name": "SFO",
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111
+    },
+    {
+      "name": "CIITY",
+      "lat": 37.7,
+      "lon": -122.5
+    },
+    {
+      "name": "SAHEY",
+      "lat": 37.72,
+      "lon": -122.55
+    }
+  ],
+  "airports": [
+    {
+      "icao": "KSFO",
+      "freq": 120.5,
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111,
+      "class": "D"
+    }
+  ],
+  "runways": [
+    {
+      "ends": ["10L", "28R"],
+      "headings": [118, 298],
+      "points": [
+        [37.62874194444444, -122.39341],
+        [37.61353805555556, -122.35716]
+      ],
+      "airport": "KSFO"
+    }
+  ],
+  "geo": [
+    {
+      "group": "KSFO DEMO RUNWAY",
+      "points": [
+        [37.62874194444444, -122.39341],
+        [37.61353805555556, -122.35716]
+      ],
+      "color": "kRunway"
+    }
+  ],
+  "regions": [
+    {
+      "name": "KSFO DEMO WATER",
+      "color": "kWater",
+      "points": [
+        [37.62, -122.42],
+        [37.62, -122.32],
+        [37.6, -122.32],
+        [37.6, -122.42]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "text": "KSFO",
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111,
+      "color": 16777215
+    }
+  ],
+  "positions": [
+    {
+      "name": "KSFO_TWR",
+      "radio": "San Francisco Tower",
+      "freq": 120.5,
+      "id": "KSFO_TWR",
+      "middle": "T",
+      "prefix": "KSFO",
+      "suffix": "TWR",
+      "acode_start": "7101",
+      "acode_end": "7177"
+    },
+    {
+      "name": "KSFO_APP",
+      "radio": "San Francisco Approach",
+      "freq": 124.2,
+      "id": "KSFO_APP",
+      "middle": "A",
+      "prefix": "KSFO",
+      "suffix": "APP",
+      "acode_start": "5201",
+      "acode_end": "5277",
+      "visibility_centers": [
+        [37.61980611111111, -122.3748211111111]
+      ]
+    }
+  ],
+  "circles": [
+    {
+      "name": "KSFO_TWR_B",
+      "center": "SFO",
+      "radius": 5
+    }
+  ],
+  "sectorlines": [
+    {
+      "name": "KSFO_APP_B",
+      "closed": true,
+      "display": [
+        ["KSFO_APP", "KSFO_TWR", "KSFO_APP"]
+      ],
+      "points": [
+        [37.5, -122.3],
+        [37.5, -122.1],
+        [37.3, -122.1],
+        [37.3, -122.3]
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "KSFO_TWR",
+      "lower": 0,
+      "upper": 3000,
+      "owners": ["KSFO_TWR", "KSFO_APP"],
+      "altowner": [
+        {
+          "label": "Mentoring",
+          "owners": ["KSFO_TWR"]
+        }
+      ],
+      "borders": ["KSFO_TWR_B"],
+      "depapt": ["KSFO"],
+      "arrapt": ["KSFO"]
+    },
+    {
+      "name": "KSFO_APP",
+      "lower": 0,
+      "upper": 10000,
+      "owners": ["KSFO_APP", "KSFO_TWR"],
+      "borders": ["KSFO_APP_B"],
+      "depapt": ["KSFO"],
+      "arrapt": ["KSFO"]
+    }
+  ],
+  "sidsstars": [
+    {
+      "type": "SID",
+      "airport": "KSFO",
+      "runway": "10L",
+      "name": "CIITY3",
+      "route": ["CIITY", "SAHEY", "SFO"]
+    },
+    {
+      "type": "STAR",
+      "airport": "KSFO",
+      "runway": "28R",
+      "name": "CIITY3",
+      "route": ["CIITY", "SAHEY", "SFO"]
+    }
+  ],
+  "copx": [
+    {
+      "type": "COPX",
+      "dep": "*",
+      "dep_rwy": "*",
+      "fix": "CIITY",
+      "arr": "*",
+      "arr_rwy": "*",
+      "from": "KSFO_TWR",
+      "to": "KSFO_APP",
+      "climb": "*",
+      "descend": "3000",
+      "name": "CIITY"
+    }
+  ],
+  "msaw": [
+    {
+      "name": "KSFO_MSAW",
+      "altitude": 3000,
+      "points": [
+        [37.55, -122.4],
+        [37.55, -122.35],
+        [37.5, -122.35],
+        [37.5, -122.4]
+      ]
+    }
+  ],
+  "radar2": [
+    {
+      "name": "KSFO ASR",
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111,
+      "p_range": 60,
+      "p_alt": 100,
+      "p_slope": 3100,
+      "s_range": 80,
+      "s_alt": 100,
+      "s_slope": 3100,
+      "c_range": 100,
+      "c_alt": 100,
+      "c_slope": 3100
+    }
+  ],
+  "freetext": [
+    {
+      "point": [37.61980611111111, -122.3748211111111],
+      "group": "KSFO",
+      "text": "KSFO TOWER 120.500"
+    }
+  ],
+  "metadata": {
+    "title": "KSFO Features Demo",
+    "version": "1.0.0",
+    "airac": "DEMO",
+    "license": "Demo data only; not for operational use.",
+    "sources": [
+      {
+        "name": "EuroScope sector tutorial examples",
+        "note": "教学数据"
+      }
+    ],
+    "notes": [
+      "演示 [REGIONS]/[LABELS]/[SIDSSTARS]/[COPX]/MSAW/RADAR2 等可选段。",
+      "程序与坐标仅为格式演示，不是真实航图数据。"
+    ]
+  }
+}

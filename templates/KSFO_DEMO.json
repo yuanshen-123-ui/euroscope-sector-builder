@@ -1,0 +1,103 @@
+{
+  "base_name": "KSFO_DEMO",
+  "info": {
+    "name": "KSFO DEMO SECTOR",
+    "code": "KSFO_DEMO",
+    "airport": "KSFO",
+    "center": [37.61980611111111, -122.3748211111111],
+    "lat_scale": 60.0,
+    "lon_scale": 47.525,
+    "mag_var": 0.0,
+    "scale": 1.0
+  },
+  "vors": [
+    {
+      "id": "SFO",
+      "freq": 115.8,
+      "lat": 37.619499166666664,
+      "lon": -122.37400055555555
+    }
+  ],
+  "fixes": [
+    {
+      "name": "SFO",
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111
+    }
+  ],
+  "airports": [
+    {
+      "icao": "KSFO",
+      "freq": 120.5,
+      "lat": 37.61980611111111,
+      "lon": -122.3748211111111,
+      "class": "D"
+    }
+  ],
+  "runways": [
+    {
+      "ends": ["10L", "28R"],
+      "headings": [118, 298],
+      "points": [
+        [37.62874194444444, -122.39341],
+        [37.61353805555556, -122.35716]
+      ],
+      "airport": "KSFO"
+    }
+  ],
+  "geo": [
+    {
+      "group": "KSFO DEMO RUNWAY",
+      "points": [
+        [37.62874194444444, -122.39341],
+        [37.61353805555556, -122.35716]
+      ],
+      "color": 16777215
+    }
+  ],
+  "positions": [
+    {
+      "name": "KSFO_TWR",
+      "radio": "San Francisco Tower",
+      "freq": 120.5,
+      "id": "KSFO_TWR",
+      "middle": "T",
+      "prefix": "KSFO",
+      "suffix": "TWR",
+      "acode_start": "7101",
+      "acode_end": "7177"
+    }
+  ],
+  "circles": [
+    {
+      "name": "KSFO_TWR_B",
+      "center": "SFO",
+      "radius": 5
+    }
+  ],
+  "sectors": [
+    {
+      "name": "KSFO_TWR",
+      "lower": 0,
+      "upper": 3000,
+      "owners": ["KSFO_TWR"],
+      "borders": ["KSFO_TWR_B"]
+    }
+  ],
+  "metadata": {
+    "title": "KSFO Demo Sector",
+    "version": "1.0.0",
+    "airac": "DEMO",
+    "license": "Demo data only; not for operational use.",
+    "sources": [
+      {
+        "name": "EuroScope 扇区制作教程 (KSFO example)",
+        "note": "教学数据，仅用于演示格式与流程"
+      }
+    ],
+    "notes": [
+      "本包只演示最小可运行结构，不保证当前 AIRAC 精度。",
+      "生产环境请用 AIP 磁差/磁向、跑道坐标和席位频率替换示例值。"
+    ]
+  }
+}
